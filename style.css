@@ -1,5 +1,5 @@
 :root{
-    --cor-principal: #595959dd ;
+    --cor-principal: #0000004b ;
     --cor-secundaria: #000000; 
     --cor-destaque: #000000;
     --cor-texto: #ffffff;
@@ -10,7 +10,7 @@
 }
 
 body {
-    background-image: url(./balé.jpg);
+    background-image: url(./geralt-ballet-359982.jpg);
     background-size: cover;
     background-position: center;
     color: var(--cor-texto);
@@ -22,7 +22,7 @@ body {
 }
 
 .cor-titulo {
-    color: #22d1d1;
+    color: #e7a517;
 }
 
 .caixa-principal{
@@ -57,7 +57,7 @@ button:hover{
 }
 
 .texto-resultado{
-    color: #22d1d1;
+    color: #ffd06b;
     font-size: 100px;
     padding: 0;
     margin: 0;
@@ -97,7 +97,7 @@ button:hover{
 }
 
 .texto-resultado{
-    color: #22d1d1;
+    color: #e7a517;
     font-size: 100px;
     padding: 0;
     margin: 0;
