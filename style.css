@@ -1,5 +1,5 @@
 :root{
-    --cor-principal: #0000004b ;
+    --cor-principal: #000000a5 ;
     --cor-secundaria: #000000; 
     --cor-destaque: #000000;
     --cor-texto: #ffffff;
@@ -22,7 +22,7 @@ body {
 }
 
 .cor-titulo {
-    color: #e7a517;
+    color: #ffd06b;
 }
 
 .caixa-principal{

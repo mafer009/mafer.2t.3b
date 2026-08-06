@@ -275,12 +275,12 @@ function respostaSelecionada(opcaoSelecionada) {
 
 function mostraResultado() {
     if (Object.keys(contagemAfirmacoes).length > 0) {
-        caixaPerguntas.innerHTML = '<a class="clique2" href="https://AlmeidaGabrielzinho.github.io/agrinho_2024">Reiniciar Teste</a> Parabéns pela tentativa. De 10 questões, você acertou: ';
+        caixaPerguntas.innerHTML = '<a class="clique2" href="https://mafer009.github.io/mafer.2t.3b/">Reiniciar Teste</a> Parabéns pela tentativa. De 10 questões, você acertou: ';
         const numeroVerdadeiro = contagemAfirmacoes['Verdadeiro'] || 0;
         textoResultado.textContent = numeroVerdadeiro > 1 ? numeroVerdadeiro : 0;
         caixaAlternativas.textContent = "";
     } else {
-        caixaPerguntas.innerHTML = '<a class="clique2" href="https://AlmeidaGabrielzinho.github.io/agrinho_2024">Reiniciar Teste</a> Parabéns pela tentativa. De 10 questões, você acertou: ';
+        caixaPerguntas.innerHTML = '<a class="clique2" href="https://mafer009.github.io/mafer.2t.3b/">Reiniciar Teste</a> Parabéns pela tentativa. De 10 questões, você acertou: ';
         textoResultado.textContent = 0;
         caixaAlternativas.textContent = "";
     }
