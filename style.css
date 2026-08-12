@@ -110,13 +110,13 @@ button:hover{
 }
 
 .clique:hover {
-    color: var(--cor-destaque);
+    color: #e7a517;
 }
 
 .clique2{    
     font-size: 20px;
     text-decoration: none;
-    color: var(--cor-destaque);
+    color: #e7a517;
 }
 
 .clique2:hover {
